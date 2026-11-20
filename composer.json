@@ -30,7 +30,7 @@
         "stan": "phpstan --level=1 analyse src tests"
     },
     "require": {
-        "php": "^8.4.27"
+        "php": "^8.4.28"
     },
     "require-dev": {
         "phpunit/phpunit": "^12.5",
